@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Komal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🌙 Dark Mode Toggle -->
+<button id="toggle">🌙</button>
+
+<!-- 🔥 Hero Section -->
+<section class="hero">
+  <h1>Hi, I'm Komal 👋</h1>
+  <p>CSE Student | Web & Graphic Designer</p>
+  <button onclick="scrollToProjects()">View My Work</button>
+</section>
+
+<!-- 👩 About -->
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science student passionate about web design and graphic design.
+    I love creating visually appealing and interactive user experiences.
+  </p>
+</section>
+
+<!-- 🎮 Skills -->
+<section class="skills">
+  <h2>My Skills</h2>
+  
+  <div class="skill">
+    <p>HTML</p>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="bar"><div style="width:70%"></div></div>
+  </div>
+
+</section>
+
+<!-- 💼 Projects -->
+<section class="projects" id="projects">
+  <h2>Projects (XP: <span id="xp">0</span>)</h2>
+
+  <div class="card" onclick="gainXP()">
+    <h3>Portfolio Website</h3>
+    <p>Modern responsive portfolio</p>
+  </div>
+
+  <div class="card" onclick="gainXP()">
+    <h3>Graphic Designs</h3>
+    <p>Creative posters & UI designs</p>
+  </div>
+
+</section>
+
+<!-- 📩 Contact -->
+<section class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: komal@email.com</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Light Mode */
+.light {
+  background: #f1f5f9;
+  color: black;
+}
+
+/* Toggle Button */
+#toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Skills */
+.skill {
+  margin: 20px auto;
+  width: 60%;
+}
+
+.bar {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.bar div {
+  height: 10px;
+  background: #38bdf8;
+  border-radius: 10px;
+}
+
+/* Projects */
+.projects {
+  background: #020617;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #38bdf8;
+  color: black;
+}
+
+/* Contact */
+.contact {
+  background: #0f172a;
+}
